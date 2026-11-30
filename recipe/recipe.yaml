@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: urllib3-future
-  version: "2.25.907"
+  version: "2.25.908"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/urllib3_future-${{ version }}.tar.gz
-  sha256: bbfd8540fc8350200fb7f96441fc53b6209adbd7ce87498744492dc3174fb662
+  sha256: e481e17447ba4fdebf165eb068593f6391b0ec93fd842e5d43f9835ea83b8417
 
 build:
   number: 0
